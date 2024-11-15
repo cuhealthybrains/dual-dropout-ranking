@@ -24,5 +24,3 @@ If you find this is useful, please cite
 and Automatic Selection of Spoken Language Biomarkers for Dementia Detection.
 
 ##
-
-Email: xiaoquan.ke@connect.polyu.hk
